@@ -41,6 +41,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[CCH Tagetik](https://www.tagetik.com/)** | Additional platforms covering consolidation, intercompany, close management, reporting, and connected financial processes for mid-market to enterprise organizations. | Custom Pricing (Enterprise Quote) | No Free Tier Available | ~$1B |
 | **[Planful](https://planful.com/)** | Additional platforms covering consolidation, intercompany, close management, reporting, and connected financial processes for mid-market to enterprise organizations. | Custom Quote (Based on modules) | No Free Tier Available | ~$500M |
 | **[Trintech Cadency](https://www.trintech.com/)** | Financial close and reconciliation platform with intercompany matching, account reconciliation, and controls designed for regulated and enterprise environments. | Custom Pricing (Enterprise Agreements) | No Free Tier Available | ~$500M |
+| **[FeeGuard](https://feeguard.dev)** | Automated payment fee, FX spread, and merchant billing leakage audit tool for B2B finance and multi-entity teams. | EUR 240 single-tool audit (or EUR 390 3-tool bundle) | Opt-in audit preview | Private / Bootstrapped |
 
 ## 🛠️ Open-Source GitHub Projects
 
